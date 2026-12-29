@@ -1,0 +1,55 @@
+{
+  "region": "Comino & Southern Gozo, Malta",
+  "source": "Aloha Boat Charters Malta (https://alohaboatchartersmalta.com.mt/comino)",
+  "updated": "2026-12-30",
+  "winds": [
+    {
+      "direction": "NW",
+      "englishName": "North-West (Mistral)",
+      "malteseName": "Majjistral",
+      "frequency": "Most common prevailing wind in Malta",
+      "exposedAreas": ["Comino north coast", "Open Gozo Channel"],
+      "shelteredAnchorages": [
+        "Crystal Lagoon (inner cliffs)",
+        "South-east Comino coves",
+        "Ħondoq ir-Rummien (Gozo)"
+      ]
+    },
+    {
+      "direction": "NE",
+      "englishName": "North-East",
+      "malteseName": "Grigal (Gregale)",
+      "frequency": "Common autumn/winter wind",
+      "exposedAreas": ["Santa Marija Bay", "St. Nicholas Bay"],
+      "shelteredAnchorages": [
+        "Blue Lagoon south channel",
+        "Crystal Lagoon",
+        "Mġarr ix-Xini (Gozo)"
+      ]
+    },
+    {
+      "direction": "SE",
+      "englishName": "South-East (Scirocco)",
+      "malteseName": "Xlokk",
+      "frequency": "Warm humid summer/autumn wind",
+      "exposedAreas": ["Crystal Lagoon entrance", "Comino south cliffs"],
+      "shelteredAnchorages": [
+        "Santa Marija Bay",
+        "North Blue Lagoon / Cominotto lee",
+        "St. Nicholas Bay"
+      ]
+    },
+    {
+      "direction": "SW",
+      "englishName": "South-West",
+      "malteseName": "Lbiċ",
+      "frequency": "Occasional Mediterranean wind",
+      "exposedAreas": ["Comino western cliffs", "Blue Lagoon west entrance"],
+      "shelteredAnchorages": [
+        "Santa Marija Bay",
+        "Santa Marija Caves",
+        "Tal-Ħalfa Rock (Gozo)"
+      ]
+    }
+  ]
+}

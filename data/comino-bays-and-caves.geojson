@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "name": "Comino Malta Bays, Sea Caves & Departure Jetties",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Blue Lagoon, Comino",
+        "category": "Lagoon / Anchorage",
+        "depth_meters": "2-5",
+        "access": "Boat or public ferry (shore landing requires blcomino.com QR pass; swimming from private boat exempt)",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/comino/bluelagoon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.3245, 36.0136]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crystal Lagoon, Comino",
+        "category": "Lagoon / Snorkelling Bay",
+        "depth_meters": "6-12",
+        "access": "Boat only (no beach or footpath; no shore pass required)",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/comino/crystallagoon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.3264, 36.0087]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lovers Cave, Comino",
+        "category": "Sea Cave",
+        "depth_meters": "3-8",
+        "access": "Small private boat only (inaccessible to large commercial ferries)",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/comino/loverscave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.3252, 36.0068]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Santa Marija Bay, Comino",
+        "category": "Sandy Beach / Sheltered Bay",
+        "depth_meters": "2-6",
+        "access": "Boat or footpath from Blue Lagoon (quiet north-coast shelter in SE/SW winds)",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/comino/santamariabay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.3375, 36.0172]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saint Mary's Tower (It-Torri ta' Santa Marija)",
+        "category": "Historic Landmark",
+        "built_year": 1618,
+        "access": "Footpath from Blue Lagoon or Santa Marija Bay",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/comino/saintmarystower"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.3296, 36.0067]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ċirkewwa Quay (North Malta Departure)",
+        "category": "Departure Point",
+        "transit_to_comino_minutes": "10-15 (private boat)",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/comino/boattrip"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.32833, 35.98778]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mġarr Harbour (Gozo Departure)",
+        "category": "Departure Point",
+        "transit_to_comino_minutes": "10-15 (private boat)",
+        "operator": "Aloha Boat Charters Malta",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.29688, 36.02440]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ħondoq ir-Rummien, Gozo",
+        "category": "Gozo Sheltered Cove",
+        "depth_meters": "3-8",
+        "access": "Popular southern Gozo swim stop combined with Comino charters",
+        "guide_url": "https://alohaboatchartersmalta.com.mt/gozo/hondoq"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.3228, 36.0294]
+      }
+    }
+  ]
+}
